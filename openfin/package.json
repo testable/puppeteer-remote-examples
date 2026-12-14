@@ -6,6 +6,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "puppeteer": "^25.19.0"
+    "puppeteer": "^26.1.0"
   }
 }
